@@ -1,0 +1,197 @@
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+#home {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 80px;
+    align-items: center;
+    width: 100%;
+}
+
+#cta {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    align-items: flex-start;
+}
+
+#cta .title {
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    color: var(--text);
+    line-height: 1.12;
+    font-weight: 700;
+}
+
+#cta .subtitle {
+    color: var(--text-soft);
+    max-width: 54ch;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+#cta_buttons {
+    display: flex;
+    justify-content: flex-start;
+    gap: 14px;
+}
+
+/* ========================================
+   BANNER / AVATAR
+======================================== */
+
+#banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar-aura {
+    position: relative;
+    display: inline-block;
+    border-radius: 24px;
+}
+
+.avatar-aura img {
+    display: block;
+    width: min(300px, 28vw);
+    height: auto;
+    border-radius: 24px;
+    border: 1px solid rgba(255,255,255,.18);
+    box-shadow:
+        0 25px 70px rgba(124,58,237,.35),
+        0 20px 60px rgba(0,0,0,.55);
+    position: relative;
+    z-index: 2;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.avatar-aura::before {
+    content: "";
+    position: absolute;
+    inset: -28px;
+    border-radius: 44px;
+    background: radial-gradient(
+        circle at 40% 30%,
+        rgba(124,58,237,.85),
+        rgba(168,85,247,.55) 30%,
+        rgba(124,58,237,.25) 55%,
+        transparent 75%
+    );
+    filter: blur(22px);
+    opacity: .85;
+    z-index: 1;
+    animation: auraPulseStrong 2.4s ease-in-out infinite;
+}
+
+.avatar-aura::after {
+    content: "";
+    position: absolute;
+    inset: -50px;
+    border-radius: 64px;
+    background: radial-gradient(circle, rgba(124,58,237,.3), transparent 70%);
+    filter: blur(40px);
+    opacity: .7;
+    z-index: 0;
+}
+
+.avatar-aura:hover img {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow:
+        0 35px 90px rgba(124,58,237,.55),
+        0 25px 70px rgba(0,0,0,.65);
+}
+
+@keyframes auraPulseStrong {
+    0% {
+        transform: scale(0.92);
+        opacity: .65;
+        filter: blur(28px);
+    }
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+        filter: blur(18px);
+    }
+    100% {
+        transform: scale(0.92);
+        opacity: .65;
+        filter: blur(28px);
+    }
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    #cta {
+        order: 2;
+        align-items: center;
+    }
+
+    #banner {
+        order: 1;
+    }
+
+    #cta .subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #cta_buttons {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .social-media-buttons {
+        justify-content: center;
+    }
+
+    .avatar-aura img {
+        width: min(240px, 60vw);
+    }
+}
+
+/* ========================================
+   CONSTRAIN NON-HERO SECTIONS
+======================================== */
+
+#sobre > .container,
+#projetos > .container,
+#skills > .container,
+#contato > .container {
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .avatar-aura::before {
+        animation: none;
+    }
+    .avatar-aura:hover img {
+        transform: none;
+    }
+}
