@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="title desc">
+  <title>Preview de projeto</title>
+  <desc>Placeholder de imagem de projeto com layout moderno.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b0d2b"/>
+      <stop offset="100%" stop-color="#321b54"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.08)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="24" fill="url(#bg)" />
+  <rect x="28" y="28" width="344" height="180" rx="16" fill="#1f1431" />
+  <rect x="44" y="48" width="120" height="16" rx="8" fill="#7C3AED" />
+  <rect x="44" y="76" width="88" height="10" rx="5" fill="#8b5cf6" />
+  <rect x="44" y="98" width="180" height="10" rx="5" fill="#a855f7" />
+  <rect x="44" y="132" width="312" height="8" rx="4" fill="#4c1d95" />
+  <rect x="44" y="150" width="220" height="8" rx="4" fill="#5b21b6" />
+  <rect x="44" y="168" width="180" height="8" rx="4" fill="#6d28d9" />
+  <rect x="28" y="220" width="344" height="16" rx="8" fill="url(#shine)" opacity="0.7" />
+</svg>

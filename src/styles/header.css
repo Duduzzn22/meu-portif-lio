@@ -133,11 +133,12 @@ header {
 #mobile_nav_list .nav-item a {
     color: var(--text-soft);
     font-size: 1rem;
+    transition: all 0.3s ease;
 }
 
-#mobile_nav_list .nav-item a:hover {
+#mobile_nav_list .nav-item a:hover,
+#mobile_nav_list .nav-item.active a {
     color: var(--text);
-    border-bottom: none;
 }
 
 /* ========================================

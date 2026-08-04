@@ -80,18 +80,29 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const sections = document.querySelectorAll('section[id]');
     const navItems = document.querySelectorAll('#nav_list .nav-item');
+    const mobileNavItems = document.querySelectorAll('#mobile_nav_list .nav-item');
 
     if ('IntersectionObserver' in window && sections.length && navItems.length) {
+        const updateNavLinks = (linkHref) => {
+            [navItems, mobileNavItems].forEach(navList => {
+                navList.forEach(item => {
+                    item.classList.remove('active');
+                    const link = item.querySelector('a');
+                    if (link) {
+                        link.removeAttribute('aria-current');
+                        if (link.getAttribute('href') === linkHref) {
+                            item.classList.add('active');
+                            link.setAttribute('aria-current', 'page');
+                        }
+                    }
+                });
+            });
+        };
+
         const sectionObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    navItems.forEach(item => {
-                        item.classList.remove('active');
-                        const link = item.querySelector('a');
-                        if (link && link.getAttribute('href') === '#' + entry.target.id) {
-                            item.classList.add('active');
-                        }
-                    });
+                    updateNavLinks('#' + entry.target.id);
                 }
             });
         }, { threshold: 0.45 });

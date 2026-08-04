@@ -13,6 +13,8 @@
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta name="theme-color" content="#0B0813" />
+  <link rel="icon" href="src/images/favicon.svg" type="image/svg+xml" />
 
   <title>Eduardo Almeida | Desenvolvedor</title>
 
@@ -22,6 +24,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#content">Ir para o conteúdo</a>
   <header>
     <nav id="navbar" aria-label="Navegação principal">
       <a href="#home" class="nav-logo" aria-label="Voltar ao início">
@@ -30,7 +33,7 @@
       </a>
 
       <ul id="nav_list">
-        <li class="nav-item active"><a href="#home">Home</a></li>
+        <li class="nav-item active"><a href="#home" aria-current="page">Home</a></li>
         <li class="nav-item"><a href="#sobre">Sobre</a></li>
         <li class="nav-item"><a href="#projetos">Projetos</a></li>
         <li class="nav-item"><a href="#skills">Skills</a></li>
@@ -217,6 +220,7 @@
                 <span class="project-type">Assistente com IA</span>
               </div>
             </div>
+            
             <p>
               Assistente pessoal com IA que integra múltiplos LLMs (Groq, Gemini, Ollama),
               reconhecimento de voz via Whisper, análise de tela, memória vetorial com ChromaDB
@@ -233,6 +237,35 @@
             <div class="row project-links">
               <a class="btn-ghost" href="https://github.com/Duduzzn22/Jarvis_2.3" target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-github"></i> Código
+              </a>
+            </div>
+          </article>
+
+          <!-- Barbearia OS -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <div class="project-icon">
+                <i class="fa-solid fa-scissors"></i>
+              </div>
+              <div>
+                <h3>Barbearia OS</h3>
+                <span class="project-type">Sistema Web</span>
+              </div>
+            </div>
+            
+            <p>
+              Sistema de gerenciamento para barbearias, com cadastro de clientes, agendamento de serviços,
+              controle de estoque e relatórios de vendas para uso do barbeiro — desenvolvido com Flask e SQLite.
+            </p>
+            <div class="tags">
+              <span class="tag tag-py">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <div class="row project-links">
+             <a class="btn-default" href="https://duduzzn22.github.io/Barber-app/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver online
               </a>
             </div>
           </article>
@@ -276,6 +309,7 @@
                 <span class="project-type">Landing Page</span>
               </div>
             </div>
+            
             <p>
               Site profissional para massoterapeuta com apresentação de serviços,
               design focado em confiança e profissionalismo — totalmente responsivo.
@@ -287,7 +321,7 @@
               <span class="tag">Responsivo</span>
             </div>
             <div class="row project-links">
-              <a class="btn-default" href="https://duduzzn22.github.io/Carla.Lira-Home/" target="_blank" rel="noopener noreferrer">
+              <a class="btn-default" href="https://massoterapeuta-home.vercel.app" target="_blank" rel="noopener noreferrer">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver online
               </a>
             </div>
@@ -315,7 +349,7 @@
               <span class="tag">UI Design</span>
             </div>
             <div class="row project-links">
-              <a class="btn-ghost" href="https://github.com/Duduzzn22" target="_blank" rel="noopener noreferrer">
+              <a class="btn-ghost" href="https://github.com/Duduzzn22/meu-portif-lio" target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-github"></i> GitHub
               </a>
             </div>
@@ -359,6 +393,8 @@
               <span class="chip">SocketIO</span>
               <span class="chip">REST APIs</span>
               <span class="chip">OpenPyXL</span>
+              <span class="chip">Automação</span>
+              <span class="chip">SQLite</span>
             </div>
           </div>
 
@@ -385,10 +421,13 @@
               <span class="chip chip-primary">Git & GitHub</span>
               <span class="chip">VS Code</span>
               <span class="chip">Figma</span>
+              <span class="chip">Appscript</span>
+
             </div>
           </div>
         </div>
       </div>
+
     </section>
 
     <!-- ======================== CONTATO ======================== -->
