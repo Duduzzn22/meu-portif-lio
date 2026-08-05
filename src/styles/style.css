@@ -726,7 +726,7 @@ button:focus-visible {
     gap: 22px;
 }
 
-..contact-actions {
+.contact-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
